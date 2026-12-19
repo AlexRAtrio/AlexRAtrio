@@ -23,13 +23,6 @@ I work on the whole path of an AI system: research, data and training, evaluatio
 
 More on EVE: [all repos](https://github.com/eve-esa) · [models](https://huggingface.co/models?author=eve-esa) · [datasets](https://huggingface.co/datasets?author=eve-esa)
 
-## GitHub in numbers
-
-<p>
-  <img src="./profile/stats.svg" height="170" alt="GitHub stats">
-  <img src="./profile/top-langs.svg" height="170" alt="Most used languages">
-</p>
-
 ## Papers
 
 All my papers, with PDFs and code, are on [alexratrio.github.io/publications](https://alexratrio.github.io/publications/).
