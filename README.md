@@ -18,6 +18,7 @@ I work on the whole path of an AI system: research, data and training, evaluatio
   <a href="https://github.com/AlexRAtrio/hermes-local-stack"><img src="./profile/pin-hermes.svg" width="49%" alt="hermes-local-stack"></a>
   <a href="https://github.com/eve-esa/mcp-tool-registry"><img src="./profile/pin-eve-mcp.svg" width="49%" alt="eve-esa/mcp-tool-registry"></a>
   <a href="https://github.com/heig-iict-ida/crpo"><img src="./profile/pin-crpo.svg" width="49%" alt="heig-iict-ida/crpo"></a>
+  <a href="https://github.com/AlexRAtrio/phd"><img src="./profile/pin-phd.svg" width="49%" alt="phd"></a>
   <a href="https://github.com/AlexRAtrio/graywell"><img src="./profile/pin-graywell.svg" width="49%" alt="graywell"></a>
 </p>
 
