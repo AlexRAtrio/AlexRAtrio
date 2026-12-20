@@ -122,7 +122,7 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">Run a local LLM on your Windows PC and let Claude</tspan><tspan dy="1.2em" x="25">delegate web research and small code jobs to Hermes Agent</tspan><tspan dy="1.2em" x="25">over MCP, in an isolated Docker sandbox. Includes a web...</tspan>
+      <tspan dy="1.2em" x="25">A local research agent for your AI assistant: Hermes Agent</tspan><tspan dy="1.2em" x="25">with an open-weights model in a locked-down Docker</tspan><tspan dy="1.2em" x="25">sandbox on your PC, exposed to any MCP client (Claude, IDE...</tspan>
     </text>
 
     <g transform="translate(30, 75)">
