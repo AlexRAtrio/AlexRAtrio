@@ -38,46 +38,6 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ env.TOKEN }}
 
-      - name: Pinned repos
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=AlexRAtrio&repo=hermes-local-stack&show_owner=false&${{ env.LOOK }}
-          path: profile/pin-hermes.svg
-          token: ${{ env.TOKEN }}
-      - uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=eve-esa&repo=mcp-tool-registry&show_owner=true&${{ env.LOOK }}
-          path: profile/pin-eve-mcp.svg
-          token: ${{ env.TOKEN }}
-      - uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=heig-iict-ida&repo=crpo&show_owner=true&${{ env.LOOK }}
-          path: profile/pin-crpo.svg
-          token: ${{ env.TOKEN }}
-      - uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=AlexRAtrio&repo=graywell&show_owner=false&${{ env.LOOK }}
-          path: profile/pin-graywell.svg
-          token: ${{ env.TOKEN }}
-
-      - uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=AlexRAtrio&repo=phd&show_owner=false&${{ env.LOOK }}
-          path: profile/pin-phd.svg
-          token: ${{ env.TOKEN }}
-
-      - uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=AlexRAtrio&repo=trackdigger&show_owner=false&${{ env.LOOK }}
-          path: profile/pin-trackdigger.svg
-          token: ${{ env.TOKEN }}
-
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
