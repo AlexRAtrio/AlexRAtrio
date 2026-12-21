@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">&#192;lex R. Atrio&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Commits  : 460, Total PRs: 32, Total PRs Merged: 30, Total Issues: 3, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Commits  : 476, Total PRs: 35, Total PRs Merged: 30, Total Issues: 3, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 200.4028191570836;
+        stroke-dashoffset: 198.42449101627312;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >460</text>
+      >476</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >32</text>
+      >35</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
