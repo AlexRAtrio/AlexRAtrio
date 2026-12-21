@@ -50,7 +50,7 @@ def header(w, h, name_size, body_size, stacked):
         y += body_size + 10
         out.append(text(x, y, body_size, FAINT, ("▸ " if line[0] == "agents" else "") + join(line)))
     y += body_size + 24
-    out.append(prompt(x, y, body_size - 1, f'<tspan fill="{TEXT}">▍<animate attributeName="opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/></tspan>'))
+    out.append(prompt(x, y, body_size - 1, f'open <tspan fill="{LINK}" text-decoration="underline">alexratrio.github.io</tspan><tspan fill="{LINK}" dx="5">↗</tspan><tspan fill="{TEXT}" dx="6">▍<animate attributeName="opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/></tspan>'))
     lights = "".join(f'<circle cx="{m + 20 + 20 * i}" cy="{m + 17}" r="6" fill="{c}"/>' for i, c in enumerate(["#ff5f57", "#febc2e", "#28c840"]))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Àlex R. Atrio. AI, end to end: research, training, evaluation, agents, product">
 <defs><clipPath id="o"><rect width="{w}" height="{h}" rx="12"/></clipPath><clipPath id="w"><rect x="{m}" y="{m}" width="{w - 2 * m}" height="{h - 2 * m - 12}" rx="10"/></clipPath></defs>
